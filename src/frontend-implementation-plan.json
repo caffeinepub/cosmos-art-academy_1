@@ -1,0 +1,322 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Cosmos Art Academy landing page (sections, gallery lightbox, booking CTA, contact)",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Build a single-page landing page with in-page navigation and all required sections.",
+      "acceptanceCriteria": [
+        "Landing page renders without errors and is readable on mobile and desktop.",
+        "Page includes the sections: Hero/CTA, Benefits, Testimonials, Student Works, Teacher Qualifications, Existing Students Locations, Contact.",
+        "Each section is reachable via in-page anchors or a simple header navigation."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "create",
+          "description": "Create the single-page React + TypeScript landing page layout with a sticky header navigation linking to in-page anchors for: Hero/CTA, Benefits, Testimonials, Student Works, Teacher Qualifications, Existing Students Locations, and Contact. Use shadcn-ui components (e.g., Button, Card, Separator) for consistent structure. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/HeaderNav.tsx",
+          "operation": "create",
+          "description": "Create a header navigation component with anchor links to each section and mobile-friendly layout. Use shadcn-ui components (e.g., Button) for nav actions. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/sections/HeroSection.tsx",
+          "operation": "create",
+          "description": "Create the hero section with headline, supporting copy, hero image, and primary CTA that opens the booking form dialog. Use shadcn-ui Button for the CTA. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/sections/BenefitsSection.tsx",
+          "operation": "create",
+          "description": "Create the benefits section container and list styling to match the page theme. Use shadcn-ui Card for section framing if appropriate. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/sections/TestimonialsSection.tsx",
+          "operation": "create",
+          "description": "Create the testimonials section with responsive card layout and role labels. Use shadcn-ui Card/Badge components. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/sections/StudentWorksSection.tsx",
+          "operation": "create",
+          "description": "Create the student works gallery section with responsive grid and click-to-enlarge behavior (delegating to a dialog/lightbox component). Use shadcn-ui Dialog for the enlarged view. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/sections/TeacherQualificationsSection.tsx",
+          "operation": "create",
+          "description": "Create the teacher qualifications section with structured English content and readable lists. Use shadcn-ui Card/Badge components for highlights. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/sections/ExistingStudentsSection.tsx",
+          "operation": "create",
+          "description": "Create the existing students locations section with the required reach statement and consistent styling. Use shadcn-ui Card if needed. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/sections/ContactSection.tsx",
+          "operation": "create",
+          "description": "Create the contact section with clickable mailto, WhatsApp link, and Instagram link. Use shadcn-ui Button/link styling for consistent interactions. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/main.tsx",
+          "operation": "modify",
+          "description": "Ensure the app renders the new App component cleanly (and remove/adjust any legacy root wiring if present) so the landing page becomes the primary view."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Add the Benefits section with the exact 8 English bullet points.",
+      "acceptanceCriteria": [
+        "Benefits section title matches the requested meaning and the 8 bullet items appear verbatim in English (emoji optional).",
+        "Benefits list is styled consistently with the rest of the page and remains readable on mobile."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/landing/sections/BenefitsSection.tsx",
+          "operation": "modify",
+          "description": "Populate the Benefits section with the exact English title meaning and these verbatim bullet points: Improves their Creativity; Enriches their Memory; Enhances their Problem-Solving Skills; Generates More Positive Emotions; Releases their Hidden Expressions; Expands their Emotional Intelligence; Multiplies their Willingness to Participate; Increases their Observation Capabilities. Use shadcn-ui typography/Card patterns as needed. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the Benefits section into the landing page in the correct order and ensure it has a stable in-page anchor id for navigation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Add a testimonials section with separate parent and student testimonial cards.",
+      "acceptanceCriteria": [
+        "Testimonials section contains multiple parent testimonials and multiple student testimonials.",
+        "Each testimonial card shows a name, role label (Parent/Student), and a short quote.",
+        "Layout is responsive (cards stack on small screens)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/landing/sections/TestimonialsSection.tsx",
+          "operation": "modify",
+          "description": "Implement testimonial card data with realistic sample names and short English quotes, clearly labeled as Parent or Student on each card. Use shadcn-ui Card and Badge components for consistent styling. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the Testimonials section into the landing page and ensure it has an in-page anchor id reachable from the header navigation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Add a Student Works gallery with responsive grid and a larger-view lightbox/dialog.",
+      "acceptanceCriteria": [
+        "Gallery renders a grid of at least 6 student artwork images.",
+        "Clicking/tapping an image opens a larger view and can be closed.",
+        "Images are served as static frontend assets (not from the backend)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/landing/StudentWorkLightbox.tsx",
+          "operation": "create",
+          "description": "Create a reusable lightbox/dialog component for viewing a larger version of an artwork with close controls and keyboard accessibility. Use shadcn-ui Dialog to implement the modal behavior. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/sections/StudentWorksSection.tsx",
+          "operation": "modify",
+          "description": "Render a responsive grid of at least 6 static images from frontend/public/assets/generated and open the lightbox/dialog on click/tap. Use shadcn-ui Card for thumbnails if desired. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the Student Works section into the landing page with an anchor id and ensure it appears in the header navigation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Add a “Book now for a free demo class” CTA (hero + bottom) that opens a booking form and submits via backend capability.",
+      "acceptanceCriteria": [
+        "A “Book now for a free demo class” button is visible in the hero section and in a lower-page CTA area.",
+        "Clicking the CTA opens a form that collects, at minimum: parent/guardian name, email or phone, child’s age (optional), and a message/preferred time (optional).",
+        "Submitting the form shows a success state and persists the booking request in the backend canister.",
+        "Form includes basic validation (required fields and email format when email is used)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/booking/BookDemoDialog.tsx",
+          "operation": "create",
+          "description": "Create a booking dialog containing the form fields (required parent/guardian name; required email or phone; optional child age; optional message/preferred time). Implement success and error UI states. Use shadcn-ui Dialog, Input, Textarea, Label, Button components. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/lib/bookingValidation.ts",
+          "operation": "create",
+          "description": "Add lightweight client-side validation helpers for required fields and email format (when an email is provided), returning user-friendly English validation messages."
+        },
+        {
+          "path": "frontend/src/services/bookingRequests.ts",
+          "operation": "create",
+          "description": "Create a small frontend service that calls the backend capability createBookingRequest(...) (as defined in frontend/src/backend.d.ts) and surfaces errors in a user-friendly way. Keep logic frontend-only (no secrets)."
+        },
+        {
+          "path": "frontend/src/components/landing/sections/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Add a prominent “Book now for a free demo class” CTA button that opens the booking dialog. Use shadcn-ui Button. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/sections/BottomCtaSection.tsx",
+          "operation": "create",
+          "description": "Create a lower-page CTA section that repeats the “Book now for a free demo class” button and opens the same booking dialog. Use shadcn-ui Card/Button for consistent styling. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the booking dialog state so both hero CTA and bottom CTA open the same form, and render the Bottom CTA section near the bottom of the page (before Contact)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Add a Teacher Qualifications section using the provided English bio and credentials.",
+      "acceptanceCriteria": [
+        "Teacher section includes all the key credentials and awards stated by the user.",
+        "Mediums/techniques are displayed as a readable list.",
+        "Content is fully in English and free of truncation/garbling."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/landing/sections/TeacherQualificationsSection.tsx",
+          "operation": "modify",
+          "description": "Populate the section with the full English teacher bio including: CBSE-affiliated reputed school; 10+ years teaching kids & adults; mediums/techniques list (Pastels, Watercolour, Poster Colour, Acrylic, Oil, mixed media); awards (Best Art Teacher 2018 & 2023; Active Art Teacher 2019); BFA from Rabindra Bharati University, Kolkata, India; taught thousands of students offline & online across the globe; friendly environment encouraging experimentation. Use shadcn-ui Badge/List styling where helpful. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Ensure the Teacher Qualifications section is included and navigable via in-page anchor."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Add an Existing Students section stating reach across specified locations.",
+      "acceptanceCriteria": [
+        "Section displays the exact locations (India, USA, UK, Sweden, Australia) in English.",
+        "Section is visually consistent with the rest of the landing page."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/landing/sections/ExistingStudentsSection.tsx",
+          "operation": "modify",
+          "description": "Add the reach statement exactly: “Across India and abroad (USA, UK, Sweden, Australia)”, displayed in clear English with consistent section styling. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Ensure the Existing Students section is included, ordered correctly, and reachable via in-page navigation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Add a Contact section with clickable email, WhatsApp, and Instagram actions for cosmos.artacademy.",
+      "acceptanceCriteria": [
+        "Contact section shows: cosmos.artacademy@gmail.com, +91 9434979784 (WhatsApp), Instagram: cosmos.artacademy.",
+        "Email uses a mailto link.",
+        "Instagram links to the appropriate Instagram profile URL for the handle.",
+        "WhatsApp contact is clickable (wa.me or similar) and the phone number is readable."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/landing/sections/ContactSection.tsx",
+          "operation": "modify",
+          "description": "Render contact details in English with clickable actions: mailto for cosmos.artacademy@gmail.com; clickable WhatsApp link using +91 9434979784 (WhatsApp); Instagram link to the profile URL for handle cosmos.artacademy. Use shadcn-ui Button/link styles for consistent interactions. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Ensure the Contact section is included as the final section and reachable via header navigation anchor."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Apply a cohesive, kid-friendly theme (not primarily blue/purple) with consistent typography and section styling.",
+      "acceptanceCriteria": [
+        "Theme uses a consistent color system and typography across all sections.",
+        "Primary palette does not rely on blue/purple as the main brand colors.",
+        "Buttons, headings, and cards share consistent styling and interaction states."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "create",
+          "description": "Create global Tailwind + CSS-variable theme definitions and base typography for a warm, playful palette (e.g., orange/yellow/green accents; avoid blue/purple as primary). Define consistent heading/body styles and section spacing tokens used by the landing page."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Adjust/extend Tailwind theme tokens if needed to support the warm kid-friendly brand palette and consistent section spacing, while staying compatible with shadcn-ui token usage."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Apply consistent Tailwind utility patterns for section padding, max-width containers, headings, cards, and button variants across all sections (using shadcn-ui components for shared interaction states). Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Add generated hero + gallery images as static assets and render them in Hero and Student Works sections.",
+      "acceptanceCriteria": [
+        "Generated images are placed under frontend/public/assets/generated and referenced directly by the frontend.",
+        "Hero section displays the hero image.",
+        "Student Works section uses the generated gallery images."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/hero-art.dim_1600x900.png",
+          "operation": "create",
+          "description": "Add the generated hero image asset at the exact path frontend/public/assets/generated/hero-art.dim_1600x900.png so it can be referenced directly by the frontend."
+        },
+        {
+          "path": "frontend/public/assets/generated/student-work-01.dim_1200x900.png",
+          "operation": "create",
+          "description": "Add the generated gallery image asset at frontend/public/assets/generated/student-work-01.dim_1200x900.png."
+        },
+        {
+          "path": "frontend/public/assets/generated/student-work-02.dim_1200x900.png",
+          "operation": "create",
+          "description": "Add the generated gallery image asset at frontend/public/assets/generated/student-work-02.dim_1200x900.png."
+        },
+        {
+          "path": "frontend/public/assets/generated/student-work-03.dim_1200x900.png",
+          "operation": "create",
+          "description": "Add the generated gallery image asset at frontend/public/assets/generated/student-work-03.dim_1200x900.png."
+        },
+        {
+          "path": "frontend/public/assets/generated/student-work-04.dim_1200x900.png",
+          "operation": "create",
+          "description": "Add the generated gallery image asset at frontend/public/assets/generated/student-work-04.dim_1200x900.png."
+        },
+        {
+          "path": "frontend/public/assets/generated/student-work-05.dim_1200x900.png",
+          "operation": "create",
+          "description": "Add the generated gallery image asset at frontend/public/assets/generated/student-work-05.dim_1200x900.png."
+        },
+        {
+          "path": "frontend/public/assets/generated/student-work-06.dim_1200x900.png",
+          "operation": "create",
+          "description": "Add the generated gallery image asset at frontend/public/assets/generated/student-work-06.dim_1200x900.png."
+        },
+        {
+          "path": "frontend/src/components/landing/sections/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Reference and render the hero image from frontend/public/assets/generated/hero-art.dim_1600x900.png with responsive sizing and appropriate alt text."
+        },
+        {
+          "path": "frontend/src/components/landing/sections/StudentWorksSection.tsx",
+          "operation": "modify",
+          "description": "Reference and render the 6 gallery images from: frontend/public/assets/generated/student-work-01.dim_1200x900.png, frontend/public/assets/generated/student-work-02.dim_1200x900.png, frontend/public/assets/generated/student-work-03.dim_1200x900.png, frontend/public/assets/generated/student-work-04.dim_1200x900.png, frontend/public/assets/generated/student-work-05.dim_1200x900.png, frontend/public/assets/generated/student-work-06.dim_1200x900.png, ensuring they are used as static assets (not loaded from the backend)."
+        }
+      ]
+    }
+  ]
+}

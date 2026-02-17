@@ -1,0 +1,18 @@
+{
+  "frontend/src/index.css": "Global styles with warm, playful OKLCH color palette (orange/yellow/green) for kids art class, including custom section utilities and design tokens for light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with warm color palette, custom font families (Poppins display font), warm shadow utility, and consistent design tokens.",
+  "frontend/src/App.tsx": "Main application component orchestrating the single-page landing layout with header navigation, all content sections, booking dialog state management, footer with attribution, and toast notifications.",
+  "frontend/src/components/landing/HeaderNav.tsx": "Sticky header navigation with logo, smooth-scroll anchor links to all sections, mobile-responsive menu, and prominent booking CTA button.",
+  "frontend/src/components/landing/sections/HeroSection.tsx": "Hero section with headline, supporting copy, hero image, primary CTA button, and stats showcasing experience, students taught, and global reach.",
+  "frontend/src/components/landing/sections/BenefitsSection.tsx": "Benefits section displaying the 8 exact benefits of joining the art class in a responsive card grid with icons and descriptions.",
+  "frontend/src/components/landing/sections/TestimonialsSection.tsx": "Testimonials section with 6 cards showing realistic parent and student quotes, names, roles (badges), and locations in a responsive grid.",
+  "frontend/src/components/landing/sections/StudentWorksSection.tsx": "Student works gallery with 6 artwork images in responsive grid, click-to-enlarge functionality, and hover effects.",
+  "frontend/src/components/landing/StudentWorkLightbox.tsx": "Reusable lightbox dialog component for viewing enlarged student artwork images with close button and keyboard accessibility.",
+  "frontend/src/components/landing/sections/TeacherQualificationsSection.tsx": "Teacher qualifications section displaying full bio, awards, education (BFA), mediums/techniques, and teaching philosophy in structured card layout.",
+  "frontend/src/components/landing/sections/ExistingStudentsSection.tsx": "Existing students section showing global reach across India, USA, UK, Sweden, and Australia with country flags and map icons.",
+  "frontend/src/components/landing/sections/BottomCtaSection.tsx": "Bottom call-to-action section with gradient card, compelling copy, and prominent booking button to encourage demo class registration.",
+  "frontend/src/components/landing/sections/ContactSection.tsx": "Contact section with three cards displaying clickable email (mailto), WhatsApp link, and Instagram profile link with icons.",
+  "frontend/src/components/booking/BookDemoDialog.tsx": "Booking dialog form component with validation, submission to backend, loading states, success confirmation, and error handling using toast notifications.",
+  "frontend/src/lib/bookingValidation.ts": "Client-side validation helper for booking form ensuring required fields (parent name, email or phone) and valid email format.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for fetching booking requests and creating new booking requests with automatic cache invalidation."
+}

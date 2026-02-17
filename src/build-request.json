@@ -1,0 +1,226 @@
+{
+  "kind": "build_request",
+  "title": "Cosmos Art Academy landing page sections: benefits, testimonials, gallery, demo booking CTA, teacher profile, and contact",
+  "projectName": "Cosmos Art Academy",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a single-page promotional landing page for an online art class for kids, with clear section structure and navigation (hero, benefits, testimonials, student works gallery, teacher qualifications, existing-students locations, and contact).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Add Benefits of joining our ONLINE ART CLASS🎨 for your Kids👩‍🎨👨‍🎨 ... and also add some testimonials of parents and students ... Add some works done by students in our online class. ... Add book now for a free demo class. ... Add teachers' qualification ... Add Existing students ... Contact ..."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Landing page renders without errors and is readable on mobile and desktop.",
+        "Page includes the sections: Hero/CTA, Benefits, Testimonials, Student Works, Teacher Qualifications, Existing Students Locations, Contact.",
+        "Each section is reachable via in-page anchors or a simple header navigation."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Add a “Benefits of joining our ONLINE ART CLASS for your Kids” section containing these exact bullet points in English: Improves their Creativity; Enriches their Memory; Enhances their Problem-Solving Skills; Generates More Positive Emotions; Releases their Hidden Expressions; Expands their Emotional Intelligence; Multiplies their Willingness to Participate; Increases their Observation Capabilities.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Benefits of joining our ONLINE ART CLASS🎨 for your Kids👩‍🎨👨‍🎨\n\n✏️Improves their Creativity.\n✏️Enriches their Memory.\n✏️Enhances their Problem-Solving Skills.\n✏️Generates More Positive Emotions.\n✏️Releases their Hidden Expressions.\n✏️Expands their Emotional Intelligence.\n✏️Multiplies their Willingness to Participate.\n✏️Increases their Observation Capabilities."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Benefits section title matches the requested meaning and the 8 bullet items appear verbatim in English (emoji optional).",
+        "Benefits list is styled consistently with the rest of the page and remains readable on mobile."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Add a testimonials section with separate testimonial cards for parents and students (use realistic sample names and short quotes in English, with a clear label such as “Parent” or “Student”).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "and also add some testimonials of parents and students"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Testimonials section contains multiple parent testimonials and multiple student testimonials.",
+        "Each testimonial card shows a name, role label (Parent/Student), and a short quote.",
+        "Layout is responsive (cards stack on small screens)."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Add a “Student Works” gallery section showcasing artworks created by students in the online class, using a responsive grid and allowing users to view a larger version of an artwork (e.g., lightbox/dialog).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Add some works done by students in our online class."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Gallery renders a grid of at least 6 student artwork images.",
+        "Clicking/tapping an image opens a larger view and can be closed.",
+        "Images are served as static frontend assets (not from the backend)."
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Add a prominent call-to-action: “Book now for a free demo class” in the hero area and again near the bottom of the page. The CTA must open a booking form and submit the request successfully.",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Add book now for a free demo class."
+        ]
+      },
+      "acceptanceCriteria": [
+        "A “Book now for a free demo class” button is visible in the hero section and in a lower-page CTA area.",
+        "Clicking the CTA opens a form that collects, at minimum: parent/guardian name, email or phone, child’s age (optional), and a message/preferred time (optional).",
+        "Submitting the form shows a success state and persists the booking request in the backend canister.",
+        "Form includes basic validation (required fields and email format when email is used)."
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Implement backend storage for demo class booking requests, including a create method to store submissions and a query method to retrieve submissions for basic verification/testing.",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Add book now for a free demo class."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Backend exposes an update method to create/save a booking request record with timestamp.",
+        "Backend exposes a query method to list booking requests (may be unprotected for now unless Internet Identity gating already exists).",
+        "Frontend booking submission calls the backend and handles errors gracefully."
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Add a “Teacher Qualifications” section using the provided teacher bio in English, including: CBSE-affiliated reputed school; 10+ years teaching kids & adults; mediums/techniques list (Pastels, Watercolour, Poster Colour, Acrylic, Oil, mixed media); awards (Best Art Teacher 2018 & 2023; Active Art Teacher 2019); BFA from Rabindra Bharati University, Kolkata, India; taught thousands of students offline & online across the globe; teaching approach encouraging experimentation in a friendly environment.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Add teachers' qualification \nI am a professional Art teacher in a highly reputed school, affiliated to CBSE, having more than 10 years of teaching experience to the kids & adults in different mediums & techniques (like...Pastels, Watercolour, Poster Colour, Acrylic, Oil and mixed media).\nI was deeply honoured to receive the award 'Best Art Teacher' in 2018 & 2023, and 'Active Art Teacher' in 2019.\nI have done Bachelor Of Fine Arts (BFA) from Rabindra Bharati University, Kolkata, India and have taught thousands of students (kids - and ts) offline & online across the globe.\nI encourage my students in every lesson to experiment and learn through a practical method conceived to develop gradually their skills and achieve their goals in a friendly environment."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Teacher section includes all the key credentials and awards stated by the user.",
+        "Mediums/techniques are displayed as a readable list.",
+        "Content is fully in English and free of truncation/garbling."
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Add an “Existing Students” section stating reach: “Across India and abroad (USA, UK, Sweden, Australia)”.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Add Existing students: Across India and abroad (USA, UK, Sweden, Australia)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Section displays the exact locations (India, USA, UK, Sweden, Australia) in English.",
+        "Section is visually consistent with the rest of the landing page."
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Add a Contact section with the provided details and clickable actions: email link, WhatsApp phone link/display, and Instagram link/handle for cosmos.artacademy.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Contact:\n\nEmail-  cosmos.artacademy@gmail.com Contact number:  +91 9434979784 (WhatsApp) Instagram-  cosmos.artacademy"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Contact section shows: cosmos.artacademy@gmail.com, +91 9434979784 (WhatsApp), Instagram: cosmos.artacademy.",
+        "Email uses a mailto link.",
+        "Instagram links to the appropriate Instagram profile URL for the handle.",
+        "WhatsApp contact is clickable (wa.me or similar) and the phone number is readable."
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Apply a coherent, distinctive visual theme suitable for a kids online art class (avoid blue/purple as a primary palette), with consistent typography, spacing, and section styling across the page.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Theme uses a consistent color system and typography across all sections.",
+        "Primary palette does not rely on blue/purple as the main brand colors.",
+        "Buttons, headings, and cards share consistent styling and interaction states."
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "text": "Add the generated static images (hero artwork + student gallery images) into the app as static assets and render them in the appropriate sections (hero and Student Works).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Add some works done by students in our online class."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Generated images are placed under frontend/public/assets/generated and referenced directly by the frontend.",
+        "Hero section displays the hero image.",
+        "Student Works section uses the generated gallery images."
+      ]
+    }
+  ],
+  "constraints": [
+    "Use English for all user-facing text.",
+    "Frontend must be built with React + TypeScript and styled with Tailwind and shadcn UI components (compose existing UI components; do not modify read-only component sources).",
+    "Backend must remain a single Motoko actor; do not introduce additional backend services or external databases."
+  ],
+  "nonGoals": [
+    "No third-party authentication providers (only Internet Identity if later required).",
+    "No payment processing.",
+    "No real-time chat, push notifications, or email/SMS sending integration.",
+    "No external CMS integration; testimonials and most content can be static except the demo booking submissions."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Colorful kid-friendly hero illustration of a child painting at a desk with art supplies, warm playful palette (hero-art.dim_1600x900.png)",
+      "Student artwork image: watercolor landscape painting, bright and cheerful (student-work-01.dim_1200x900.png)",
+      "Student artwork image: pastel drawing of flowers, vibrant colors (student-work-02.dim_1200x900.png)",
+      "Student artwork image: acrylic painting of a sunset, bold brush strokes (student-work-03.dim_1200x900.png)",
+      "Student artwork image: poster color animal illustration, cute and friendly style (student-work-04.dim_1200x900.png)",
+      "Student artwork image: mixed media abstract art, playful textures (student-work-05.dim_1200x900.png)",
+      "Student artwork image: oil painting style still life of fruits, simplified kid-friendly (student-work-06.dim_1200x900.png)"
+    ],
+    "edits": []
+  }
+}

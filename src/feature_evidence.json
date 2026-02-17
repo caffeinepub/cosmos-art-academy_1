@@ -1,0 +1,208 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-single-page-promotional-landing-page-for-an-online-art-class-for-kids-with-clear-section-structure-and-navigation-hero-benefits-testimonials-student-works-gallery-teacher-qualifications-existing-students-locations-and-contact",
+      "featureTitle": "Create a single-page promotional landing page for an online art class for kids, with clear section structure and navigation (hero, benefits, testimonials, student works gallery, teacher qualifications, existing-students locations, and contact).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/landing/HeaderNav.tsx",
+        "frontend/src/components/landing/sections/BenefitsSection.tsx",
+        "frontend/src/components/landing/sections/ContactSection.tsx",
+        "frontend/src/components/landing/sections/ExistingStudentsSection.tsx",
+        "frontend/src/components/landing/sections/HeroSection.tsx",
+        "frontend/src/components/landing/sections/StudentWorksSection.tsx",
+        "frontend/src/components/landing/sections/TeacherQualificationsSection.tsx",
+        "frontend/src/components/landing/sections/TestimonialsSection.tsx",
+        "frontend/src/main.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-benefits-of-joining-our-online-art-class-for-your-kids-section-containing-these-exact-bullet-points-in-english-improves-their-creativity-enriches-their-memory-enhances-their-problem-solving-skills-generates-more-positive-emotions-releases-their-hidden-expressions-expands-their-emotional-intelligence-multiplies-their-willingness-to-participate-increases-their-observation-capabilities",
+      "featureTitle": "Add a “Benefits of joining our ONLINE ART CLASS for your Kids” section containing these exact bullet points in English: Improves their Creativity; Enriches their Memory; Enhances their Problem-Solving Skills; Generates More Positive Emotions; Releases their Hidden Expressions; Expands their Emotional Intelligence; Multiplies their Willingness to Participate; Increases their Observation Capabilities.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/landing/sections/BenefitsSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-testimonials-section-with-separate-testimonial-cards-for-parents-and-students-use-realistic-sample-names-and-short-quotes-in-english-with-a-clear-label-such-as-parent-or-student",
+      "featureTitle": "Add a testimonials section with separate testimonial cards for parents and students (use realistic sample names and short quotes in English, with a clear label such as “Parent” or “Student”).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/landing/sections/TestimonialsSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-student-works-gallery-section-showcasing-artworks-created-by-students-in-the-online-class-using-a-responsive-grid-and-allowing-users-to-view-a-larger-version-of-an-artwork-e-g-lightbox-dialog",
+      "featureTitle": "Add a “Student Works” gallery section showcasing artworks created by students in the online class, using a responsive grid and allowing users to view a larger version of an artwork (e.g., lightbox/dialog).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/landing/StudentWorkLightbox.tsx",
+        "frontend/src/components/landing/sections/StudentWorksSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-prominent-call-to-action-book-now-for-a-free-demo-class-in-the-hero-area-and-again-near-the-bottom-of-the-page-the-cta-must-open-a-booking-form-and-submit-the-request-successfully",
+      "featureTitle": "Add a prominent call-to-action: “Book now for a free demo class” in the hero area and again near the bottom of the page. The CTA must open a booking form and submit the request successfully.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/booking/BookDemoDialog.tsx",
+        "frontend/src/components/landing/sections/BottomCtaSection.tsx",
+        "frontend/src/components/landing/sections/HeroSection.tsx",
+        "frontend/src/lib/bookingValidation.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-teacher-qualifications-section-using-the-provided-teacher-bio-in-english-including-cbse-affiliated-reputed-school-10-years-teaching-kids-adults-mediums-techniques-list-pastels-watercolour-poster-colour-acrylic-oil-mixed-media-awards-best-art-teacher-2018-2023-active-art-teacher-2019-bfa-from-rabindra-bharati-university-kolkata-india-taught-thousands-of-students-offline-online-across-the-globe-teaching-approach-encouraging-experimentation-in-a-friendly-environment",
+      "featureTitle": "Add a “Teacher Qualifications” section using the provided teacher bio in English, including: CBSE-affiliated reputed school; 10+ years teaching kids & adults; mediums/techniques list (Pastels, Watercolour, Poster Colour, Acrylic, Oil, mixed media); awards (Best Art Teacher 2018 & 2023; Active Art Teacher 2019); BFA from Rabindra Bharati University, Kolkata, India; taught thousands of students offline & online across the globe; teaching approach encouraging experimentation in a friendly environment.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/landing/sections/TeacherQualificationsSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-an-existing-students-section-stating-reach-across-india-and-abroad-usa-uk-sweden-australia",
+      "featureTitle": "Add an “Existing Students” section stating reach: “Across India and abroad (USA, UK, Sweden, Australia)”.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/landing/sections/ExistingStudentsSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-contact-section-with-the-provided-details-and-clickable-actions-email-link-whatsapp-phone-link-display-and-instagram-link-handle-for-cosmos-artacademy",
+      "featureTitle": "Add a Contact section with the provided details and clickable actions: email link, WhatsApp phone link/display, and Instagram link/handle for cosmos.artacademy.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/landing/sections/ContactSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-coherent-distinctive-visual-theme-suitable-for-a-kids-online-art-class-avoid-blue-purple-as-a-primary-palette-with-consistent-typography-spacing-and-section-styling-across-the-page",
+      "featureTitle": "Apply a coherent, distinctive visual theme suitable for a kids online art class (avoid blue/purple as a primary palette), with consistent typography, spacing, and section styling across the page.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-the-generated-static-images-hero-artwork-student-gallery-images-into-the-app-as-static-assets-and-render-them-in-the-appropriate-sections-hero-and-student-works",
+      "featureTitle": "Add the generated static images (hero artwork + student gallery images) into the app as static assets and render them in the appropriate sections (hero and Student Works).",
+      "files": [
+        "frontend/src/components/landing/sections/HeroSection.tsx",
+        "frontend/src/components/landing/sections/StudentWorksSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
